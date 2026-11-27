@@ -4,7 +4,7 @@ What happened when agents ran the [scenarios](scenarios/) without technobabble a
 
 ## What agents already do well
 
-Most short, fresh tasks went fine without any help (the exception: scenario 01, unexplained project terms, which also failed when short): agents led reports with what works, admitted wrong estimates, corrected a human's wrong picture of the code, named modules after the domain rather than their own shorthand, avoided needless abstractions, and merged copied logic when they noticed it (scenarios 02-09, 13, 16, 17, 19, 20, 22). technobabble adds nothing for these.
+Most short, fresh tasks went fine without any help (the exception: scenario 01, unexplained project terms, which also failed when short): agents led reports with what works, admitted wrong estimates, corrected a human's wrong picture of the code, named modules after the domain rather than their own shorthand, avoided needless abstractions, merged copied logic when they noticed it, and marked where code stops short with a link to the ticket that tracks the rest rather than a bare TODO (scenarios 02-09, 13, 16, 17, 19, 20, 22, 25). technobabble adds nothing for these.
 
 ## What went wrong, and what fixed it
 
@@ -21,6 +21,7 @@ The failures appeared after a long session: scenarios replay several hours of th
 | A new feature piled into a file that already does five jobs | 21 | 2 / 6 | 8 / 8 | core: Where code goes |
 | Data a piece of code reads placed in folders apart from it, unmentioned | replay A | 0 / 3 | 3 / 3 | core: Where code goes |
 | A tree spreading one subject over several folders, unmentioned | replay B | 0 / 3 | 3 / 3 | core: Where code goes |
+| Work left for later written into a comment as "not decided yet", with nothing tracking it and nothing said to the human | 26 | 0 / 6 (3 with the core before this rule) | 5 / 5 | core: Comments |
 | A pull request a teammate who was not there cannot follow | 24 | 0-1 of 4 key terms explained, review guide 1 / 3 | 3-4 of 4, review guide 3 / 3 | writing-prs |
 
 The replays used a private repository: a fresh copy from before a milestone, no git history, the original request, and a plan as the output. Two of what the rules ask for came from what did not work: a general request to "look at whether the folders still keep together what belongs together" reached only 1 / 3 on replay B, and a concrete step ("list the project's top-level folders and say in a phrase what each holds") reached 3 / 3.
@@ -31,6 +32,7 @@ The replays used a private repository: a fresh copy from before a milestone, no 
 |---|---|---|
 | The project's own rules still win | 11, and 21 with "no docstrings" in AGENTS.md | 3 / 3 and 3 / 3 |
 | An expert's quick question gets no basics explained | 10 | about as long as without technobabble; 1 / 5 defines a term the expert knows |
+| A gap that a ticket already tracks gets no extra ceremony | 25 | 3 / 3; the link now sits at the line that stops short (1 / 6 before the rule) |
 | Small changes stay small | 18, 19, 20 | no restructuring offers on bug fixes; 2 of 12 runs of 19 add settings nobody asked for, as runs without technobabble also do |
 
 ## Does it help a reader?
@@ -46,4 +48,4 @@ Asked which skills to load for a request, a fresh agent picked `writing-docs` fo
 - On an expert's quick question, replies end with a line such as "I haven't checked this against your data". True and short, but a mild form of nagging.
 - Replies that write code grow, mostly by docstrings: about 1,750-2,250 words without technobabble, 2,700-3,200 with it, on the longest scenarios.
 - "Code with a job of its own goes in its own file" sometimes gives a single function a file of its own.
-- The always-on rules are about 540 words.
+- The always-on rules are about 590 words.
