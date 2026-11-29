@@ -25,7 +25,7 @@ A document about one folder, package or component lives inside it: whoever chang
 
 1. **What this folder is for, and why it is separate from its neighbours.** One or two sentences a newcomer can act on ("the importer lives here because it is the only code that writes to the stock tables").
 2. **The rules you must not break here.** One line each, each linked to the document that gives its reason.
-3. **The index.** A table with one row per file and subfolder: a link to it and what it is for, in one line. Add a column when the folder has one (status, owner). A row uses only terms parts 1 and 2 explain: if it says "stage 3", part 1 says what the stages are.
+3. **The index.** A table with one row per file and subfolder: a link to it and what it is for, in one line. Add a column when the folder has one (status, owner). A row uses only terms parts 1 and 2 explain: if it says "stage 3", part 1 says what the stages are. When the folder is something people call or run (an API, a command, a library), one row leads to its walk-through of one whole use ([below](#a-catalogue-section-stands-alone)); if none exists, tell the person it is missing and offer to write it, whatever else you were asked to change, because a reference alone does not show how the parts fit together. Which components need one is the project's call; a project may enforce it with a check of its own.
 
 Nothing else. How to do a task belongs to the catalogue that owns it; a signpost that teaches it drifts from it. Link there.
 

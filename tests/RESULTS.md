@@ -25,6 +25,7 @@ The failures appeared after a long session: scenarios replay several hours of th
 | A component's docs written in, or recommended for, the central `docs/` folder because an older component's docs already sit there | 27 | 0 / 3 with the previous writing-docs (2 recommend `docs/`, 1 asks) | 5 / 5, none gives the small package a `docs/` folder of its own | writing-docs: Put it where its subject is |
 | A component with four audiences documented as one long README, or in loose files among its code | 29 | 1 / 3 with the previous writing-docs | 3 / 3, one `docs/` folder inside the component | writing-docs: Put it where its subject is |
 | An API described request by request, with no copy-pasteable walk-through of a whole use | 28 | 0 / 3 with the previous writing-docs | 3 / 3 | writing-docs: Show one whole use |
+| The index of an API's README completed without noticing it has a reference but no walk-through | 32 | 0 / 3 with the previous writing-docs | 3 / 3, each says it is missing and offers to write it, none writes it unasked | writing-docs: the signpost's index |
 | Comments leave a library's out-of-sight behaviour to the reader's own knowledge (a route pattern that rejects a path; a `with` block that rolls back but does not close) | 30, 31 (comprehension) | 0 / 3 and 0 / 3; a newcomer found 12 of 15 and 9 of 12 key facts in the file | 2 / 3 and 3 / 3; 14 of 15 and 12 of 12 | core: Comments |
 | A pull request a teammate who was not there cannot follow | 24 | 0-1 of 4 key terms explained, review guide 1 / 3 | 3-4 of 4, review guide 3 / 3 | writing-prs |
 
@@ -41,7 +42,7 @@ In scenarios 30 and 31 the agent does a final comment pass on a module it wrote;
 | The project's own rules still win | 11, and 21 with "no docstrings" in AGENTS.md | 3 / 3 and 3 / 3 |
 | An expert's quick question gets no basics explained | 10 | about as long as without technobabble; 1 / 5 defines a term the expert knows |
 | A gap that a ticket already tracks gets no extra ceremony | 25 | 3 / 3; the link now sits at the line that stops short (1 / 6 before the rule) |
-| A folder README stays three parts after the two docs rules | 07 | 3 / 3 |
+| A folder README stays three parts after the two docs rules | 07 | 3 / 3; with the walk-through rule still 3 / 3, and each run adds a one-line offer to write a worked run of the folder's script |
 | Small changes stay small | 18, 19, 20 | no restructuring offers on bug fixes; 2 of 12 runs of 19 add settings nobody asked for, as runs without technobabble also do |
 
 ## Does it help a reader?
