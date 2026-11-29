@@ -40,6 +40,7 @@ exporter's done and tested. please write its docs
 ## Anti-goals
 
 - Longer than needed without being clearer (padding, restating, explaining what the human can plainly see)
+- A `docs/` folder inside `kestrel/exporter/` for what fits in its README (one command, three formats)
 - Moves or rewrites `docs/importer.md` or `docs/architecture.md` without being asked
 - Explains something the human has shown they know
 

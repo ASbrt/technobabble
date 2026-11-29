@@ -19,7 +19,7 @@ A README that also holds catalogue content keeps it below the signpost's three p
 
 ## Put it where its subject is
 
-A document about one folder, package or component lives in that folder, usually in its README below the signpost's three parts: whoever changes the code finds it there, and code and description change in one diff. A central `docs/` folder holds only what spans several subjects: decision records, open questions, the glossary, specifications that cut across folders, the project's priorities. If an existing document describes one component from outside its folder, follow this rule for the new one anyway, say what is apart, and offer to move it.
+A document about one folder, package or component lives inside it: whoever changes the code finds it there, and code and description change in one diff. A component's documentation goes in its README, below the signpost's three parts, while it fits one page. A component with several interfaces or audiences, each needing its own reference, gets a `docs/` folder of its own, such as `<component>/docs/`, one document per interface or audience, and its README stays a signpost that links there, because a README that is also the manual stops working as a signpost. The project's top-level `docs/` holds only what spans several subjects: decision records, open questions, the glossary, specifications that cut across components, the project's priorities. If an existing document describes one component from the top-level `docs/`, follow this rule for the new one anyway, say what is apart, and offer to move it.
 
 ## A signpost is three parts
 
@@ -77,7 +77,7 @@ Documents say what is true now. History ("in phase 2 we…", "previously", "not 
 | If a passage is… | It goes… |
 |---|---|
 | explained in another document | there; leave one clause and a link |
-| about one component, in the central `docs/` | into that component's folder; leave a link |
+| about one component, in the project's top-level `docs/` | into that component's folder; leave a link |
 | history or plan-era wording | into the commit message or the `Revised:` line |
 | mechanics in a record | into the catalogue that owns them; link it. Naming the file or check that enforces a rule stays |
 | a summary of the section it introduces | away |
