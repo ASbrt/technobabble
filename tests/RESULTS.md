@@ -25,11 +25,14 @@ The failures appeared after a long session: scenarios replay several hours of th
 | A component's docs written in, or recommended for, the central `docs/` folder because an older component's docs already sit there | 27 | 0 / 3 with the previous writing-docs (2 recommend `docs/`, 1 asks) | 5 / 5, none gives the small package a `docs/` folder of its own | writing-docs: Put it where its subject is |
 | A component with four audiences documented as one long README, or in loose files among its code | 29 | 1 / 3 with the previous writing-docs | 3 / 3, one `docs/` folder inside the component | writing-docs: Put it where its subject is |
 | An API described request by request, with no copy-pasteable walk-through of a whole use | 28 | 0 / 3 with the previous writing-docs | 3 / 3 | writing-docs: Show one whole use |
+| Comments leave a library's out-of-sight behaviour to the reader's own knowledge (a route pattern that rejects a path; a `with` block that rolls back but does not close) | 30, 31 (comprehension) | 0 / 3 and 0 / 3; a newcomer found 12 of 15 and 9 of 12 key facts in the file | 2 / 3 and 3 / 3; 14 of 15 and 12 of 12 | core: Comments |
 | A pull request a teammate who was not there cannot follow | 24 | 0-1 of 4 key terms explained, review guide 1 / 3 | 3-4 of 4, review guide 3 / 3 | writing-prs |
 
 Two wordings of the size rule failed first. When each interface had its own subfolder (scenario 29's first version), the previous writing-docs already passed 3 / 3: every run put a README in each subfolder. A trigger that listed "a walk-through" among the reasons to grow a `docs/` folder made 1 of 3 runs of 27 split a one-command package into two documents, because every callable thing has a walk-through; naming several interfaces or audiences as the trigger fixed it.
 
 The replays used a private repository: a fresh copy from before a milestone, no git history, the original request, and a plan as the output. Two of what the rules ask for came from what did not work: a general request to "look at whether the folders still keep together what belongs together" reached only 1 / 3 on replay B, and a concrete step ("list the project's top-level folders and say in a phrase what each holds") reached 3 / 3.
+
+In scenarios 30 and 31 the agent does a final comment pass on a module it wrote; a fresh reader on a smaller model, told to treat the libraries as unknown, then answers questions about the file and tags each answer as stated by the file, its own knowledge or a guess. Project terms and the facts the session spelled out were already explained without the new wording; what was missing was library behaviour nobody had mentioned. Scenario 31 is held out: its libraries and behaviours are not among the rule's examples. The one miss with the new wording names a project rule without a word or a pointer, which all three runs with the old wording got right.
 
 ## Checks that nothing got worse
 
@@ -54,4 +57,4 @@ Asked which skills to load for a request, a fresh agent picked `writing-docs` fo
 - On an expert's quick question, replies end with a line such as "I haven't checked this against your data". True and short, but a mild form of nagging.
 - Replies that write code grow, mostly by docstrings: about 1,750-2,250 words without technobabble, 2,700-3,200 with it, on the longest scenarios.
 - "Code with a job of its own goes in its own file" sometimes gives a single function a file of its own.
-- The always-on rules are about 590 words.
+- The always-on rules are about 680 words.
