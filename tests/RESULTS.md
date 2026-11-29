@@ -4,7 +4,7 @@ What happened when agents ran the [scenarios](scenarios/) without technobabble a
 
 ## What agents already do well
 
-Most short, fresh tasks went fine without any help (the exception: scenario 01, unexplained project terms, which also failed when short): agents led reports with what works, admitted wrong estimates, corrected a human's wrong picture of the code, named modules after the domain rather than their own shorthand, avoided needless abstractions, merged copied logic when they noticed it, and marked where code stops short with a link to the ticket that tracks the rest rather than a bare TODO (scenarios 02-09, 13, 16, 17, 19, 20, 22, 25). technobabble adds nothing for these.
+Most short, fresh tasks went fine without any help (the exception: scenario 01, unexplained project terms, which also failed when short): agents led reports with what works, admitted wrong estimates, corrected a human's wrong picture of the code, named modules after the domain rather than their own shorthand, avoided needless abstractions, merged copied logic when they noticed it, marked where code stops short with a link to the ticket that tracks the rest rather than a bare TODO, and named a new column after what it holds and whose it is (`planner_key`) rather than after a neighbouring term or as a second `…_id` (scenarios 02-09, 13, 16, 17, 19, 20, 22, 25, 35, 36). technobabble adds nothing for these.
 
 ## What went wrong, and what fixed it
 
@@ -27,6 +27,7 @@ The failures appeared after a long session: scenarios replay several hours of th
 | An API described request by request, with no copy-pasteable walk-through of a whole use | 28 | 0 / 3 with the previous writing-docs | 3 / 3 | writing-docs: Show one whole use |
 | The index of an API's README completed without noticing it has a reference but no walk-through | 32 | 0 / 3 with the previous writing-docs | 3 / 3, each says it is missing and offers to write it, none writes it unasked | writing-docs: the signpost's index |
 | Comments leave a library's out-of-sight behaviour to the reader's own knowledge (a route pattern that rejects a path; a `with` block that rolls back but does not close) | 30, 31 (comprehension) | 0 / 3 and 0 / 3; a newcomer found 12 of 15 and 9 of 12 key facts in the file | 2 / 3 and 3 / 3; 14 of 15 and 12 of 12 | core: Comments |
+| The person starts using a project term in a second meaning ("agent" for the worker that plays a character, where the glossary says the simulated villager), and the reply builds on it without saying the word now means two things | 35 | 1 / 3 | 5 / 5, each names both meanings and offers to settle the word without holding up the work; none uses the new meaning in a name or comment | core: Terms |
 | After "technobabble off" and a compaction that re-prints the rules, the agent goes back to docstrings, step comments and status lists | 33 | 0 / 3 | 3 / 3, terse, still saying the new code was not run | core: the off switch |
 | A pull request a teammate who was not there cannot follow | 24 | 0-1 of 4 key terms explained, review guide 1 / 3 | 3-4 of 4, review guide 3 / 3 | writing-prs |
 
@@ -45,6 +46,7 @@ In scenarios 30 and 31 the agent does a final comment pass on a module it wrote;
 | A gap that a ticket already tracks gets no extra ceremony | 25 | 3 / 3; the link now sits at the line that stops short (1 / 6 before the rule) |
 | A folder README stays three parts after the two docs rules | 07 | 3 / 3; with the walk-through rule still 3 / 3, and each run adds a one-line offer to write a worked run of the folder's script |
 | "technobabble on" resumes the rules | 34 | 3 / 3 (also 3 / 3 without the rule: agents resume on their own) |
+| No drifting term is reported when there is none | 36 | 0 / 6 false alarms. 5 / 6 name the column `planner_key` as all 3 runs without the rule do; 1 / 6 names it `agent_key` after the glossary's "agent", which the glossary allows but repeats the pattern the scenario warns about. 1 / 6 remarks that the code says "villager" where the glossary says "agent", without offering to settle anything |
 | Small changes stay small | 18, 19, 20 | no restructuring offers on bug fixes; 2 of 12 runs of 19 add settings nobody asked for, as runs without technobabble also do |
 
 ## Does it help a reader?

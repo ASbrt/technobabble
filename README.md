@@ -7,7 +7,7 @@ This repository contains a short set of rules, loaded into every session, plus t
 
 **In every session** ([core.md](core.md)), the agent:
 
-- explains project terms, identifiers or abbreviations in a few words the first time it uses it, unless you used it yourself,
+- explains project terms, identifiers or abbreviations in a few words the first time it uses it, unless you used it yourself, and says so when a term starts being used in a second meaning,
 - says when a name is one it made up, or describes the thing plainly instead,
 - says what it ran or checked and what it did not,
 - documents code for someone new to it: what each module is for, what each function takes, returns and how it works, short comments for the steps, session history is banned from code comments,
