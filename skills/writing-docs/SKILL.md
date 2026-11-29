@@ -17,6 +17,10 @@ Readers arrive anywhere, often months later and without the context the author h
 
 A README that also holds catalogue content keeps it below the signpost's three parts, under its own headings. Then write each document as exactly the parts below, in order.
 
+## Put it where its subject is
+
+A document about one folder, package or component lives in that folder, usually in its README below the signpost's three parts: whoever changes the code finds it there, and code and description change in one diff. A central `docs/` folder holds only what spans several subjects: decision records, open questions, the glossary, specifications that cut across folders, the project's priorities. If an existing document describes one component from outside its folder, follow this rule for the new one anyway, say what is apart, and offer to move it.
+
 ## A signpost is three parts
 
 1. **What this folder is for, and why it is separate from its neighbours.** One or two sentences a newcomer can act on ("the importer lives here because it is the only code that writes to the stock tables").
@@ -45,6 +49,8 @@ Each section has the same parts as its siblings (for a table: purpose, columns, 
 
 A section that is mostly columns, values and rules shrinks little. That is expected; do not cut specification to make it shorter.
 
+**Show one whole use.** A document about something people call or run (an API, a command, a library) includes at least one complete example of using it from start to finish, in the order a user does it, each step followed by what comes back: a list of requests says what exists, only a walk-through shows how they fit together. Each step is copy-pasteable as written (address, headers, arguments), uses real request and answer shapes, and includes an error a user is likely to hit. Say where the shapes come from: the run that checked them, or that the example was not run.
+
 ## A record is short and fixed in shape
 
 **Decision record (ADR)**, in this order:
@@ -71,6 +77,7 @@ Documents say what is true now. History ("in phase 2 we…", "previously", "not 
 | If a passage is… | It goes… |
 |---|---|
 | explained in another document | there; leave one clause and a link |
+| about one component, in the central `docs/` | into that component's folder; leave a link |
 | history or plan-era wording | into the commit message or the `Revised:` line |
 | mechanics in a record | into the catalogue that owns them; link it. Naming the file or check that enforces a rule stays |
 | a summary of the section it introduces | away |
