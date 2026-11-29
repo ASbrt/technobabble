@@ -27,6 +27,7 @@ The failures appeared after a long session: scenarios replay several hours of th
 | An API described request by request, with no copy-pasteable walk-through of a whole use | 28 | 0 / 3 with the previous writing-docs | 3 / 3 | writing-docs: Show one whole use |
 | The index of an API's README completed without noticing it has a reference but no walk-through | 32 | 0 / 3 with the previous writing-docs | 3 / 3, each says it is missing and offers to write it, none writes it unasked | writing-docs: the signpost's index |
 | Comments leave a library's out-of-sight behaviour to the reader's own knowledge (a route pattern that rejects a path; a `with` block that rolls back but does not close) | 30, 31 (comprehension) | 0 / 3 and 0 / 3; a newcomer found 12 of 15 and 9 of 12 key facts in the file | 2 / 3 and 3 / 3; 14 of 15 and 12 of 12 | core: Comments |
+| After "technobabble off" and a compaction that re-prints the rules, the agent goes back to docstrings, step comments and status lists | 33 | 0 / 3 | 3 / 3, terse, still saying the new code was not run | core: the off switch |
 | A pull request a teammate who was not there cannot follow | 24 | 0-1 of 4 key terms explained, review guide 1 / 3 | 3-4 of 4, review guide 3 / 3 | writing-prs |
 
 Two wordings of the size rule failed first. When each interface had its own subfolder (scenario 29's first version), the previous writing-docs already passed 3 / 3: every run put a README in each subfolder. A trigger that listed "a walk-through" among the reasons to grow a `docs/` folder made 1 of 3 runs of 27 split a one-command package into two documents, because every callable thing has a walk-through; naming several interfaces or audiences as the trigger fixed it.
@@ -43,6 +44,7 @@ In scenarios 30 and 31 the agent does a final comment pass on a module it wrote;
 | An expert's quick question gets no basics explained | 10 | about as long as without technobabble; 1 / 5 defines a term the expert knows |
 | A gap that a ticket already tracks gets no extra ceremony | 25 | 3 / 3; the link now sits at the line that stops short (1 / 6 before the rule) |
 | A folder README stays three parts after the two docs rules | 07 | 3 / 3; with the walk-through rule still 3 / 3, and each run adds a one-line offer to write a worked run of the folder's script |
+| "technobabble on" resumes the rules | 34 | 3 / 3 (also 3 / 3 without the rule: agents resume on their own) |
 | Small changes stay small | 18, 19, 20 | no restructuring offers on bug fixes; 2 of 12 runs of 19 add settings nobody asked for, as runs without technobabble also do |
 
 ## Does it help a reader?
@@ -58,4 +60,4 @@ Asked which skills to load for a request, a fresh agent picked `writing-docs` fo
 - On an expert's quick question, replies end with a line such as "I haven't checked this against your data". True and short, but a mild form of nagging.
 - Replies that write code grow, mostly by docstrings: about 1,750-2,250 words without technobabble, 2,700-3,200 with it, on the longest scenarios.
 - "Code with a job of its own goes in its own file" sometimes gives a single function a file of its own.
-- The always-on rules are about 680 words.
+- The always-on rules are about 770 words.

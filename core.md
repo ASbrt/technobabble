@@ -8,3 +8,5 @@ The person you work with sees your messages, not your work: not your tool calls 
 - **Precision stays.** Explain a technical term instead of swapping it for a vaguer one. Add no disclaimers when nothing new was coined.
 
 A project's own instructions (AGENTS.md, CLAUDE.md, project skills) come first. For documentation, use `technobabble:writing-docs`.
+
+When the person writes "technobabble off", stop applying these rules and technobabble's skills from that message on, until they write "technobabble on": reply tersely, define no terms, write no In/Out/How docstrings or step comments, and give status in one plain line (still never claiming a check you did not run). Acknowledge either switch in one short line. The switch lasts for this conversation and changes no files or settings; the project's own instructions still apply. If these rules reappear after the conversation was summarised or compacted, an earlier "technobabble off" still holds.

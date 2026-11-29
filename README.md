@@ -20,7 +20,7 @@ This repository contains a short set of rules, loaded into every session, plus t
 
 It works together with [superpowers](https://github.com/obra/superpowers) and installs it as a dependency. superpowers covers how the agent works (planning, test-driven development, checking before claiming success); technobabble covers how that work is explained.
 
-A project's own instructions (AGENTS.md, CLAUDE.md, its own skills) come first. To turn a rule off for one project, say so there: a line in AGENTS.md such as "Comment only why something is done; no docstrings" replaces the comment rule. 
+A project's own instructions (AGENTS.md, CLAUDE.md, its own skills) come first. To turn a rule off for one project, say so there: a line in AGENTS.md such as "Comment only why something is done; no docstrings" replaces the comment rule. To pause all of technobabble for one conversation, write "technobabble off"; "technobabble on" resumes it. The pause changes no files or settings, and the project's own instructions still apply.
 
 ## Install
 
