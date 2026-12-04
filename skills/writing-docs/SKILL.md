@@ -72,6 +72,8 @@ The Decision says *what* and *why*. Commands, flags and step-by-step procedures 
 
 Documents say what is true now. History ("in phase 2 we…", "previously", "not yet", "as of milestone 3") goes in commit messages, or in a record's `Revised:` line.
 
+When a change renames or removes something, a search for its name misses ranges that include it ("stages 04–07") and diagrams; check those too.
+
 ## Before you finish: the cutting pass
 
 | If a passage is… | It goes… |
@@ -79,7 +81,7 @@ Documents say what is true now. History ("in phase 2 we…", "previously", "not 
 | explained in another document | there; leave one clause and a link |
 | about one component, in the project's top-level `docs/` | into that component's folder; leave a link |
 | history or plan-era wording | into the commit message or the `Revised:` line |
-| mechanics in a record | into the catalogue that owns them; link it. Naming the file or check that enforces a rule stays |
+| mechanics in a record | into the catalogue that owns them; link it. Naming what enforces a rule stays: the table, trigger, check or function by its own name, linked to the catalogue section that says where it is defined, never a file path, which goes stale when code is reorganised while the record is not rewritten |
 | a summary of the section it introduces | away |
 | what the reader sees anyway (what a table plainly shows, what a heading already says) | away; spend the words on what is not obvious: why two things are separate, what goes wrong if you ignore it |
 | filler ("exactly", "deliberately", "that is", "in other words") | away, when the sentence works without it |
