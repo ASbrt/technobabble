@@ -5,7 +5,7 @@ description: Use when writing or editing documentation - a folder README, a refe
 
 # Writing docs
 
-Readers arrive anywhere, often months later and without the context the author had. So each document says only its own thing and the rest is one link away: a concept is explained once, where it is owned, and elsewhere gets one clause and a link. The project's own instructions say which of its files is which kind and who owns which fact; where they say more than this skill, they win.
+Readers arrive anywhere, often months later and without the context the author had, and few follow links. So each place a reader can land (a document, a catalogue section, a record) makes sense on its own, and links add depth, never meaning. A fact (a value, a list, a rule's details, a decision's full argument) lives in one place; elsewhere it gets one clause, saying what it is, and a link. The project's own instructions say which of its files is which kind and who owns which fact; where they say more than this skill, they win.
 
 ## First: which kind of document is it?
 
@@ -74,6 +74,14 @@ Documents say what is true now. History ("in phase 2 we…", "previously", "not 
 
 When a change renames or removes something, a search for its name misses ranges that include it ("stages 04–07") and diagrams; check those too.
 
+## Each landing place explains itself
+
+- **Terms.** A term the passage relies on gets a clause saying what it is the first time it appears in each section a reader can land on, even when the glossary defines it; the glossary link follows the clause, not instead of it. "a [strike](glossary.md#strike) (a mark against a member for a late return)".
+- **Numbers.** A record, item, section or milestone named by number gets words saying what it decided or holds: "ADR-006 item 2 (a whole shelf was the smallest booking)". In an `Amends:` line, each amended item says in a clause what changes.
+- **Reasons.** A sentence must not need its link: not "rejected for the reasons of ADR-005" but the reason in a clause, then the link.
+- **Orientation, not copies.** The clause gives only what the reader needs to follow this passage: what something is, or what was decided. Details the passage does not rest on (prices, sizes, limits, a rule's other conditions) stay with their owner. If the clause could become wrong while its owner stays right, it says too much.
+- **Read more.** Where the links are many, gather them after the explanation, as a "Read more:" line, rather than threading them through it.
+
 ## Before you finish: the cutting pass
 
 | If a passage is… | It goes… |
@@ -87,6 +95,6 @@ When a change renames or removes something, a search for its name misses ranges 
 | filler ("exactly", "deliberately", "that is", "in other words") | away, when the sentence works without it |
 | a label such as "In plain words:" | away; the first sentence does that job unlabelled |
 
-Then reread as a newcomer: every term is either explained here or linked (to the glossary, if the project has one). If one is not, add a link, not a paragraph.
+Then reread as a newcomer who follows no link: every term and every numbered reference is explained here in a clause, and linked (to the glossary, if the project has one) for more. If one is not, add a clause and a link, not a paragraph.
 
 If two documents disagree, or a claim does not match the code, do not fix it silently while cutting: report it, and let the maintainer decide which is right.
