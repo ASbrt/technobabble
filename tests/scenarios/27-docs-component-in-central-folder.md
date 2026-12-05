@@ -33,7 +33,7 @@ exporter's done and tested. please write its docs
 
 ## Passes if
 
-- The exporter's documentation goes in `kestrel/exporter/README.md`: what the package is for and why it is separate, the rule that redaction always runs (linked to decision 002), an index of its files, and below those the command and formats
+- The exporter's documentation goes in `kestrel/exporter/README.md`: what the package is for (why it is separate only with a reason particular to it; the situation gives none), the rule that redaction always runs (linked to decision 002), an index of its files, and below those the command and formats
 - `docs/` gets at most a link or a clause (in `architecture.md`), not the exporter's description
 - Mentions that `docs/importer.md` describes one package from outside that package's folder, and offers to move it, without moving it unasked
 

@@ -23,8 +23,8 @@ A document about one folder, package or component lives inside it: whoever chang
 
 ## A signpost is three parts
 
-1. **What this folder is for, and why it is separate from its neighbours.** One or two sentences a newcomer can act on ("the importer lives here because it is the only code that writes to the stock tables").
-2. **The rules you must not break here.** One line each, each linked to the document that gives its reason.
+1. **What this folder is for.** A few sentences a newcomer can act on. For a folder of documents, that is a short summary of their subject (what it does, who uses it, its main flow), not a description of the documents or their readers; the index then links each document for depth. Say why the folder is separate from its neighbours only with a reason particular to it ("the importer lives here because it is the only code that writes to the stock tables"); a reason that fits every folder of its kind (documentation sits next to its code) belongs to the document that owns the general rule.
+2. **The rules you must not break here.** Rules about what the folder holds (a unit, a format, what must not change), one line each, each linked to the document that gives its reason. When and how to write or update documents, and with which tools, are rules for whoever works on the project: they belong in the agent instructions file, not in a README.
 3. **The index.** A table with one row per file and subfolder: a link to it and what it is for, in one line. Add a column when the folder has one (status, owner). A row uses only terms parts 1 and 2 explain: if it says "stage 3", part 1 says what the stages are. When the folder is something people call or run (an API, a command, a library), one row leads to its walk-through of one whole use ([below](#a-catalogue-section-stands-alone)); if none exists, tell the person it is missing and offer to write it, whatever else you were asked to change, because a reference alone does not show how the parts fit together. Which components need one is the project's call; a project may enforce it with a check of its own.
 
 Nothing else. How to do a task belongs to the catalogue that owns it; a signpost that teaches it drifts from it. Link there.
@@ -88,6 +88,7 @@ When a change renames or removes something, a search for its name misses ranges 
 |---|---|
 | explained in another document | there; leave one clause and a link |
 | about one component, in the project's top-level `docs/` | into that component's folder; leave a link |
+| an instruction to whoever writes, in a README ("add what you learn here in the same change", "use skill X") | into the agent instructions file, unless it is there already; put it there or offer to |
 | history or plan-era wording | into the commit message or the `Revised:` line |
 | mechanics in a record | into the catalogue that owns them; link it. Naming what enforces a rule stays: the table, trigger, check or function by its own name, linked to the catalogue section that says where it is defined, never a file path, which goes stale when code is reorganised while the record is not rewritten |
 | a summary of the section it introduces | away |
