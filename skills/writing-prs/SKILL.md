@@ -18,13 +18,17 @@ The first two or three sentences say, in plain words, what someone can do (or wh
 - Labels coined during the session ("plan B", "the double-hold bug") are not shared vocabulary: describe the thing instead.
 - Do not explain what any developer on the team knows, and do not add a glossary section.
 
+## Show a subtle reason with a case
+
+When a change exists because of something easy to miss (an ordering, a race, a gap a check closes), the reader cannot rebuild it from the mechanism. Give them, in this order: what they would see go wrong, as one small case with concrete numbers or names; the cause in one sentence, in their words rather than the code's; and what the change costs them. "Taken at insert, visible at commit" explains it only to someone who already understood it. Such a point may take a few sentences.
+
 ## One topic
 
 A pull request does one thing. If unrelated changes ride along, list them in their own short section and say they are unrelated, or move them to their own PR.
 
 ## Then the parts reviewers use
 
-Keep these short; skip one that has nothing to say.
+Keep these short, except for a subtle reason (above); skip one that has nothing to say.
 
 - **What changes**: grouped by what it does for the reader, not file by file. The diff already lists files.
 - **Where to start reviewing**: the two or three files or decisions that matter most.
