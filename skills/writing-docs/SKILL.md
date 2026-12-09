@@ -1,6 +1,6 @@
 ---
 name: writing-docs
-description: Use when writing or editing documentation - a folder README, a reference document, a decision record (ADR), an open question, a glossary, or a project's agent instructions file.
+description: Use when writing, editing or tightening documentation - a folder README, a reference document, an explanation of how something works, a decision record (ADR), an open question, a glossary, or a project's agent instructions file.
 ---
 
 # Writing docs
@@ -14,6 +14,7 @@ Readers arrive anywhere, often months later and without the context the author h
 | **Signpost** | a folder's `README.md`; the top-level `README.md`; the agent instructions file | first, to get one's bearings |
 | **Catalogue** | a data model, a list of settings, a glossary, a deployment guide | one section at a time, when it is needed |
 | **Record** | a decision record (ADR), an open question | to learn what was decided or is open, when and why |
+| **Explanation** | how sync works; why an edit can be lost | to understand how something works, away from any task |
 
 A README that also holds catalogue content keeps it below the signpost's three parts, under its own headings. Then write each document as exactly the parts below, in order.
 
@@ -68,6 +69,17 @@ The Decision says *what* and *why*. Commands, flags and step-by-step procedures 
 
 **When you rewrite a record,** what it decided, when, why, and the alternatives it rejected are fixed: the new text has the same items and reasons in fewer words, and adds none. If it got longer, mechanics crept in. Add a `**Revised:**` line.
 
+## An explanation says how something works
+
+Write an explanation when people keep asking how something works, rather than how to use it. The kind comes from [Diátaxis](https://diataxis.fr), where the catalogue is called "reference". An explanation has these parts, in order:
+
+1. The problem the thing solves, in a few sentences.
+2. How it works, with one worked example that uses concrete names and values.
+3. How it relates to its neighbours: what it hands on, and what it leaves to them.
+4. Links for depth: the catalogue for fields and values, the records for decisions.
+
+A record says why something was decided. An explanation says how it works. So give a decision's reason in one clause and link the record. Don't copy the alternatives that the record rejected, because the record owns them.
+
 ## Describe the current state
 
 Documents say what is true now. History ("in phase 2 we…", "previously", "not yet", "as of milestone 3") goes in commit messages, or in a record's `Revised:` line.
@@ -82,7 +94,27 @@ When a change renames or removes something, a search for its name misses ranges 
 - **Orientation, not copies.** The clause gives only what the reader needs to follow this passage: what something is, or what was decided. Details the passage does not rest on (prices, sizes, limits, a rule's other conditions) stay with their owner. If the clause could become wrong while its owner stays right, it says too much.
 - **Read more.** Where the links are many, gather them after the explanation, as a "Read more:" line, rather than threading them through it.
 
+## Write sentences a newcomer reads once
+
+These rules come from the [Google developer documentation style guide](https://developers.google.com/style) (CC BY 4.0) and from Strunk's *The Elements of Style*. A document that is easy to read beats one that is short.
+
+- **One idea per sentence.** If a sentence needs a semicolon, a colon or a third comma to hold together, split it. Don't hang clauses off each other with "and", "so", "while" or "where". Start a new sentence instead.
+- **Keep the small words.** Words such as "because", "so that", "then", "instead", "that" and "the" carry the logic. Without them a sentence reads like a note. Write "The build checks that every stop has an audio file", not "Build checks every stop has audio".
+- **Name the thing.** Don't let "this", "that" or "it" stand alone where the reader has to look back for its meaning. Add the noun: "This command renames the folder."
+- **Use the standard term.** Use the field's own word, and the same word every time. Don't swap in a plainer word you made up, least of all when the reader also sees the term on screen: write "the write-ahead log (WAL)", not "the change record". When readers include people outside the field, explain the term in a few words where it first appears. Project terms always get that explanation ([above](#each-landing-place-explains-itself)).
+- **Say how certain something is** with "must", "can" or "might". Avoid "should", because the reader can't tell a requirement from a hope. Write "The last line reads…", not "The last line should read…".
+- **Don't call anything easy.** Leave out "simply", "just", "easy" and "obviously". For a reader who is stuck, they're false.
+
+Instructions follow three more rules:
+
+- Put the purpose or the condition first: "To check the data, run…", "If the script stops with `no base backup`, pick a later time."
+- Give one action per numbered step, and say where it happens: "In a terminal on the server, run…".
+- Show a value the reader must replace as a placeholder, such as `<TARGET-TIME>`. Say what goes there, and give an example.
+
 ## Before you finish: the cutting pass
+
+Cut words that carry nothing. Keep the words that carry the logic, and keep each sentence to one idea. A cut that merges two sentences, or drops "because" or "then", makes the text harder to read, not easier.
+
 
 | If a passage is… | It goes… |
 |---|---|
@@ -93,9 +125,11 @@ When a change renames or removes something, a search for its name misses ranges 
 | mechanics in a record | into the catalogue that owns them; link it. Naming what enforces a rule stays: the table, trigger, check or function by its own name, linked to the catalogue section that says where it is defined, never a file path, which goes stale when code is reorganised while the record is not rewritten |
 | a summary of the section it introduces | away |
 | what the reader sees anyway (what a table plainly shows, what a heading already says) | away; spend the words on what is not obvious: why two things are separate, what goes wrong if you ignore it |
-| filler ("exactly", "deliberately", "that is", "in other words") | away, when the sentence works without it |
+| filler ("exactly", "deliberately", "that is", "in other words", "it is worth noting that", "in order to", "basically") | away, when the sentence means the same without it |
 | a label such as "In plain words:" | away; the first sentence does that job unlabelled |
 
-Then reread as a newcomer who follows no link: every term and every numbered reference is explained here in a clause, and linked (to the glossary, if the project has one) for more. If one is not, add a clause and a link, not a paragraph.
+Then reread as a newcomer who follows no link: every term and every numbered reference is explained here in a clause, and linked (to the glossary, if the project has one) for more. If one is not, add a clause and a link, not a paragraph. Mark each sentence you would have to read twice, and split it or add the missing word.
+
+Last, check the text against the [signs of AI writing](ai-writing-signs.md) and fix each one you find. Check every link, path, function name and record number against the repository, and tell the person about any you can't find.
 
 If two documents disagree, or a claim does not match the code, do not fix it silently while cutting: report it, and let the maintainer decide which is right.

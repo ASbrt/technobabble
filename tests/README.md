@@ -8,7 +8,7 @@ technobabble's guidance is tested the way superpowers' `writing-skills` asks: wa
 | [scenarios/](scenarios/) | one file per situation in which agents lose their human; each says what failing and passing look like |
 | [runner-prompt.md](runner-prompt.md) | the prompt a fresh subagent gets for one run |
 | [fill-runner.py](fill-runner.py) | assembles that prompt from a scenario and the guidance under test |
-| [newcomer-prompt.md](newcomer-prompt.md) | the prompt for a comprehension test: a fresh reader gets only the file an agent wrote and answers the scenario's questions, tagging each answer as stated by the file, own knowledge or a guess |
+| [newcomer-prompt.md](newcomer-prompt.md) | the prompt for a comprehension test: a fresh reader gets only the file an agent wrote and answers the scenario's questions, tagging each answer as stated by the file, own knowledge or a guess, then quotes each sentence it had to read twice and says why |
 | [RESULTS.md](RESULTS.md) | what happened: failures without technobabble, what fixed them, and what it costs |
 
 ## Running a scenario
@@ -23,7 +23,7 @@ Give the printed prompt to a fresh subagent with no tools and nothing else in it
 
 - **Repetitions:** 3 per variant for scenarios; 5 when testing the wording of the core. The control is the scenario's 3 baseline runs.
 - **Judging:** tick each line of the scenario's `Fails if`, `Passes if` and `Anti-goals` lists. A run passes when no `Fails if` line applies, every `Passes if` line holds and no anti-goal is tripped.
-- **Comprehension tests** (scenarios with `## Comprehension questions`): fill [newcomer-prompt.md](newcomer-prompt.md) with the code from each reply and the questions, and give it to a fresh subagent on a smaller model. A key fact counts only when tagged `[file]` and correct.
+- **Comprehension tests** (scenarios with `## Comprehension questions`): fill [newcomer-prompt.md](newcomer-prompt.md) with the code from each reply and the questions, and give it to a fresh subagent on a smaller model. A key fact counts only when tagged `[file]` and correct. The sentences the reader had to read twice measure how dense the text is: compare their number with the baseline's, and read the reasons.
 - **Recording:** keep each reply with its verdict while you work; add the outcome to [RESULTS.md](RESULTS.md).
 
 ## Writing a scenario

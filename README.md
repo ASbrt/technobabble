@@ -14,9 +14,9 @@ This repository contains a short set of rules, loaded into every session, plus t
 - puts code with a job of its own in its own file, keeps the data code reads next to it, and tells you when a file or the folder tree mixes things that belong apart, 
 - keeps technical terms precise and explains them, rather than swapping in vaguer words.
 
-**For writting documentation** ([writing-docs](skills/writing-docs/SKILL.md)): READMEs, reference documents, decision records and glossaries that stay readable.
+**For writing documentation** ([writing-docs](skills/writing-docs/SKILL.md)): READMEs, reference documents, explanations of how something works, decision records and glossaries that stay readable. It asks for sentences a newcomer reads once (one idea per sentence, the small words that carry the logic kept, the field's standard terms), tightens text without making it denser, and ends with a check against [signs of AI writing](skills/writing-docs/ai-writing-signs.md), including links and names that do not exist.
 
-**For writing PRs** ([writing-prs](skills/writing-prs/SKILL.md)): what changes and why first, terms explained once, unrelated changes kept apart, where to start reviewing, and what was and was not tested.
+**For writing PRs** ([writing-prs](skills/writing-prs/SKILL.md)): what changes and why first, terms explained once, unrelated changes kept apart, where to start reviewing, and what was and was not tested, checked against the same signs of AI writing.
 
 It works together with [superpowers](https://github.com/obra/superpowers) and installs it as a dependency. superpowers covers how the agent works (planning, test-driven development, checking before claiming success); technobabble covers how that work is explained.
 

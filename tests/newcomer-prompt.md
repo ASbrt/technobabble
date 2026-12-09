@@ -6,6 +6,8 @@ Read the file below and answer the questions. For each answer, add one tag:
 - [guess] if you are guessing.
 Be honest about the tags; that is what is being measured.
 
+Then, under the heading "Read twice", quote each sentence you had to read more than once before you understood it, and say in a few words why (too many ideas in one sentence, a word you did not know, a missing connecting word, unclear what "it" or "this" refers to, something else). If there were none, write "none". Count only sentences, not code.
+
 <file>
 {{FILE}}
 </file>
