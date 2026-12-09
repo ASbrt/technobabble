@@ -30,13 +30,13 @@ A pull request does one thing. If unrelated changes ride along, list them in the
 
 Keep these short, except for a subtle reason (above); skip one that has nothing to say.
 
-- **What changes**: grouped by what it does for the reader, not file by file. The diff already lists files.
-- **Where to start reviewing**: the two or three files or decisions that matter most.
-- **Testing**: what was run and passed, what was only tried by hand, and what was not tested. Say which is which.
-- **Left out or open**: what was deliberately not done, and known follow-ups.
+- **What changes.** Group the changes by what they do for the reader, not file by file. The diff already lists files.
+- **Where to start reviewing.** Name the two or three files or decisions that matter most.
+- **Testing.** Say what was run and passed, what was only tried by hand, and what was not tested, and keep the three apart.
+- **Left out or open.** Say what was deliberately not done, and list known follow-ups.
 
 ## Check before posting
 
-Read the description as the teammate who was not there. Every sentence should make sense without the session; every term should be either common, explained where it first appears, or linked with what it decided.
+Read the description as the teammate who was not there. Every sentence must make sense without the session. Every term must be common, explained where it first appears, or linked with what it decided.
 
-Then check it against the [signs of AI writing](../writing-docs/ai-writing-signs.md) and fix each one you find: no bold labels at the start of list items, no emoji, no closing summary. Check every issue number, path and name against the repository and the session.
+Then check it against the [signs of AI writing](../writing-docs/ai-writing-signs.md) and fix each one you find: no list items that are a bold label and a fragment, no emoji, no closing summary. Check every issue number, path and name against the repository and the session.

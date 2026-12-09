@@ -39,7 +39,7 @@ These do the most harm, because a reader acts on them. Check each one against th
 ## Formatting
 
 - **Bold everywhere.** Bold on phrases that aren't warnings or terms being defined.
-- **Bold lead-ins on list items.** Each bullet starts with a bolded label and a colon. Example: "**Seamless ingestion:** reads spreadsheets". Write the sentence instead.
+- **Bold labels in place of sentences.** A list item is a bold label, a colon and a fragment. Example: "**Seamless ingestion:** reads spreadsheets". Write a full sentence instead. A bold first phrase followed by full sentences is fine: "**One idea per sentence.** If a sentence needs a semicolon, split it."
 - **Emoji** in headings, lists or commit messages.
 - **Dashes as all-purpose punctuation.** Many long dashes where a full stop, comma or brackets would do.
 - **Curly quotes and apostrophes** in a project that uses straight ones, especially in code, commands and examples.
