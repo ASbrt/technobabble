@@ -38,3 +38,5 @@ Keep these short, except for a subtle reason (above); skip one that has nothing 
 ## Check before posting
 
 Read the description as the teammate who was not there. Every sentence should make sense without the session; every term should be either common, explained where it first appears, or linked with what it decided.
+
+Then check it against the [signs of AI writing](../writing-docs/ai-writing-signs.md) and fix each one you find: no bold labels at the start of list items, no emoji, no closing summary. Check every issue number, path and name against the repository and the session.
